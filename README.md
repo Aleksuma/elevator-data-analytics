@@ -36,16 +36,16 @@ A grain elevator needs a consistent view of inventory movement, grain quality an
 
 The key recommendations are to reconcile the clean-weight methodology, verify silo movements and document IDs, and obtain a physical inventory measurement before making decisions. Drying and cleaning represent approximately 95.9% of modeled write-offs; these are not necessarily financial losses. No savings, actual shortage, real inventory or ROI is claimed.
 
-## Dashboard previews
-### 1. Inventory and investor overview
-![Inventory dashboard](previews/01_investor.png)
+## Dashboard Previews
 
-### 2. Operations and grain quality
-![Operations dashboard](previews/02_operations.png)
+### 1. Investor Dashboard
+![Investor Dashboard](01_investor.png)
 
-### 3. Data quality and audit priorities
-![Audit dashboard](previews/03_risks.png)
+### 2. Operational Analytics
+![Operational Analytics](02_operations.png)
 
+### 3. Risk & Audit Dashboard
+![Risk & Audit Dashboard](03_risks.png)
 ## Reproduce the analysis
 Open `Elevator_Data_Analytics_Portfolio_v3.xlsx` in desktop Excel and start with **00 Портфоліо**. Six presentation sheets are visible: the case overview, three dashboards, methodology and findings. The overview displays the live QA summary. Eight technical sheets (QA, model parameters, source ledgers and calculation helpers) are hidden, not deleted. In desktop Excel, right-click a sheet tab and select Unhide to inspect the synthetic transactions, assumptions and detailed tests. The model covers one crop, eight simulated silos and January–July 2024. Expand monthly ranges and formulas before adding months or silos. The workbook is primarily in Ukrainian.
 
